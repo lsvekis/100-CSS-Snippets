@@ -1,0 +1,11 @@
+/* CSS Snippet 089
+Description:
+Reusable CSS utility snippet.
+How to use:
+Import this file or copy the styles into your main stylesheet.
+*/
+
+.example-089 {
+  padding: 1rem;
+  border-radius: 12px;
+}

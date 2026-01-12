@@ -1,0 +1,11 @@
+/* CSS Snippet 062
+Description:
+Reusable CSS utility snippet.
+How to use:
+Import this file or copy the styles into your main stylesheet.
+*/
+
+.example-062 {
+  padding: 1rem;
+  border-radius: 12px;
+}
